@@ -1,0 +1,41 @@
+{
+"dayId": "day-01",
+"questions": [
+{
+"id": "q1",
+"question": "Which conjunction is best to show contrast?",
+"options": [
+"Provided that",
+"Whereas",
+"Because",
+"Moreover"
+],
+"answerIndex": 1,
+"explanation": "'Whereas' is used to contrast two different facts."
+},
+{
+"id": "q2",
+"question": "Complete: '___ you finish on time, you can go home.'",
+"options": [
+"Although",
+"Provided that",
+"Whereas",
+"However"
+],
+"answerIndex": 1,
+"explanation": "'Provided that' expresses a condition."
+},
+{
+"id": "q3",
+"question": "What does 'sophisticated' mean in this context?",
+"options": [
+"Simple",
+"Complex and advanced",
+"Old",
+"Easy"
+],
+"answerIndex": 1,
+"explanation": "It refers to something advanced and refined."
+}
+]
+}

@@ -1,0 +1,60 @@
+{
+"weeks": [
+{
+"week": 1,
+"title": "Advanced Grammatical Structures",
+"goal": "Sử dụng thành thạo các cấu trúc câu phức, câu đảo ngữ và mệnh đề quan hệ để diễn đạt ý tưởng sắc bén.",
+"dayIds": [
+"day-01",
+"day-02",
+"day-03",
+"day-04",
+"day-05",
+"day-06",
+"day-07"
+]
+},
+{
+"week": 2,
+"title": "Academic & Professional Vocabulary",
+"goal": "Mở rộng vốn từ vựng học thuật và collocations theo chủ đề để tăng độ chính xác trong văn bản trang trọng.",
+"dayIds": [
+"day-08",
+"day-09",
+"day-10",
+"day-11",
+"day-12",
+"day-13",
+"day-14"
+]
+},
+{
+"week": 3,
+"title": "Cohesive Writing & Stylistic Variation",
+"goal": "Viết được các đoạn văn mạch lạc, sử dụng các từ nối nâng cao và thay đổi phong cách viết tùy theo ngữ cảnh.",
+"dayIds": [
+"day-15",
+"day-16",
+"day-17",
+"day-18",
+"day-19",
+"day-20",
+"day-21"
+]
+},
+{
+"week": 4,
+"title": "Advanced Listening & Fluent Expression",
+"goal": "Hiểu sâu các sắc thái trong hội thoại tốc độ nhanh và trình bày quan điểm thuyết phục với lập luận logic.",
+"dayIds": [
+"day-22",
+"day-23",
+"day-24",
+"day-25",
+"day-26",
+"day-27",
+"day-28"
+]
+}
+]
+}
